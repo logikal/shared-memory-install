@@ -2,7 +2,7 @@
   "mcpServers": {
     "shared-memory": {
       "transport": "http",
-      "url": "https://memory.tailnet.example/mcp"
+      "url": "https://mcp-memory-service.tail6a522.ts.net/mcp"
     }
   }
 }

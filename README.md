@@ -4,8 +4,8 @@ Bootstrap repo for shared agent memory using mcp-memory-service.
 
 ## Replace these before use
 
-- https://memory.tailnet.example/mcp
-- https://memory.tailnet.example
+- https://mcp-memory-service.tail6a522.ts.net/mcp
+- https://mcp-memory-service.tail6a522.ts.net
 
 ## Structure
 

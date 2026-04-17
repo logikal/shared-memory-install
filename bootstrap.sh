@@ -13,8 +13,8 @@ Bootstrap repo for shared agent memory using mcp-memory-service.
 
 ## Replace these before use
 
-- https://memory.tailnet.example/mcp
-- https://memory.tailnet.example
+- https://mcp-memory-service.tail6a522.ts.net/mcp
+- https://mcp-memory-service.tail6a522.ts.net
 
 ## Structure
 
@@ -123,7 +123,7 @@ cat << 'CLAUDE' > templates/claude-code/managed-mcp.json
   "mcpServers": {
     "shared-memory": {
       "transport": "http",
-      "url": "https://memory.tailnet.example/mcp"
+      "url": "https://mcp-memory-service.tail6a522.ts.net/mcp"
     }
   }
 }
@@ -135,7 +135,7 @@ CLAUDE
 cat << 'CODEX' > templates/codex/config.toml
 [mcp_servers.shared-memory]
 transport = "http"
-url = "https://memory.tailnet.example/mcp"
+url = "https://mcp-memory-service.tail6a522.ts.net/mcp"
 CODEX
 
 ########################################
@@ -155,7 +155,7 @@ STEER
 ########################################
 cat << 'SCRIPT1' > scripts/install-claude-code.sh
 #!/usr/bin/env bash
-claude mcp add --transport http shared-memory https://memory.tailnet.example/mcp
+claude mcp add --transport http shared-memory https://mcp-memory-service.tail6a522.ts.net/mcp
 SCRIPT1
 
 cat << 'SCRIPT2' > scripts/install-codex.sh
