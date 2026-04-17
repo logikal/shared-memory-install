@@ -1,0 +1,3 @@
+[mcp_servers.shared-memory]
+transport = "http"
+url = "https://memory.tailnet.example/mcp"
